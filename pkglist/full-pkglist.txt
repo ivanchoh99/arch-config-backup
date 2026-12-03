@@ -120,6 +120,7 @@ union
 unrar
 vim
 visual-studio-code-bin
+vlc
 vulkan-intel
 vulkan-nouveau
 vulkan-radeon
