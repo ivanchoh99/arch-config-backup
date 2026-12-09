@@ -76,6 +76,7 @@ oxygen
 oxygen-cursors
 oxygen-sounds
 papirus-icon-theme
+pinta
 pipewire-jack
 plasma-activities
 plasma-activities-stats
