@@ -1,4 +1,5 @@
 7zip
+android-studio
 ark
 aurorae
 base
